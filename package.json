@@ -1,0 +1,16 @@
+{
+  "name": "suras-parampara",
+  "version": "1.0.0",
+  "description": "Suras Parampara — Secure organic D2C storefront with unified login, payment gateway, per-product shipping, and role-protected admin console.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
